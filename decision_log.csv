@@ -1,0 +1,9 @@
+Step,Decision,Reason
+Duplicates,Retain duplicates,Identical records may represent valid bookings
+Partition,Stratified group split,Preserve proportions and prevent duplicate overlap
+Imputation,Median imputation for numerical features,Selected through cross-validation
+Encoding,One-hot encoding with rare grouping for supervised tasks,Reduce dimensionality without imposing category order
+Scaling,StandardScaler,Best supervised grid search performance
+Classification,Original feature set,Highest Macro F1 of 0.7335
+Regression,Reduced feature set,Lowest observed MAE of 22.5591
+Unsupervised,Combined representation with 11 features,Include numerical and meal information
