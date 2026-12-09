@@ -5,29 +5,29 @@ ArrivalDateYear,int64,3,0,0.0,932.734375,Year of arrival,Year,Unexpected categor
 ArrivalDateMonth,str,12,0,0.0,6401.2607421875,Month of arrival,Month,Unexpected category or value,At initial booking,Candidate Feature
 ArrivalDateWeekNumber,int64,53,0,0.0,932.734375,Week number of arrival,Week,Outside 1-53,At initial booking,Candidate Feature
 ArrivalDateDayOfMonth,int64,31,0,0.0,932.734375,Day of arrival,Day,Outside 1-31,At initial booking,Candidate Feature
-StaysInWeekendNights,int64,17,0,0.0,932.734375,Number of weekend nights,Nights,Negative or non-integer values,Requires verification,Candidate Feature
-StaysInWeekNights,int64,35,0,0.0,932.734375,Number of weekday nights,Nights,Negative or non-integer values,Requires verification,Candidate Feature
-Adults,int64,14,0,0.0,932.734375,Number of adults,Persons,Negative or non-integer values,Requires verification,Candidate Feature
-Children,float64,5,4,0.003350364352123293,932.734375,Number of children,Persons,Negative or non-integer values,Requires verification,Candidate Feature
-Babies,int64,5,0,0.0,932.734375,Number of babies,Persons,Negative or non-integer values,Requires verification,Candidate Feature
-Meal,str,5,0,0.0,5954.1728515625,Type of meal booked,Category,Unexpected category or value,Requires verification,Candidate Feature
-Country,str,177,488,0.40874445095904177,6051.9931640625,Country of origin,Category,Unexpected category or value,Requires verification,Candidate Feature
-MarketSegment,str,8,0,0.0,6764.62890625,Market segment designation,Category,Unexpected category or value,Requires verification,Candidate Feature
-DistributionChannel,str,5,0,0.0,6335.9833984375,Booking distribution channel,Category,Unexpected category or value,Requires verification,Candidate Feature
-IsRepeatedGuest,int64,2,0,0.0,932.734375,Whether the guest is a repeated guest,Binary (0/1),Values other than 0 or 1,Requires verification,Candidate Feature
-PreviousCancellations,int64,15,0,0.0,932.734375,Number of previous canceled bookings,Count,Negative or non-integer values,Requires verification,Candidate Feature
-PreviousBookingsNotCanceled,int64,73,0,0.0,932.734375,Number of previous non-canceled bookings,Count,Negative or non-integer values,Requires verification,Candidate Feature
+StaysInWeekendNights,int64,17,0,0.0,932.734375,Number of weekend nights,Nights,Negative or non-integer values,"Entered at booking, may be updated before arrival",Candidate Feature
+StaysInWeekNights,int64,35,0,0.0,932.734375,Number of weekday nights,Nights,Negative or non-integer values,"Entered at booking, may be updated before arrival",Candidate Feature
+Adults,int64,14,0,0.0,932.734375,Number of adults,Persons,Negative or non-integer values,"Entered at booking, may be updated before arrival",Candidate Feature
+Children,float64,5,4,0.003350364352123293,932.734375,Number of children,Persons,Negative or non-integer values,"Entered at booking, may be updated before arrival",Candidate Feature
+Babies,int64,5,0,0.0,932.734375,Number of babies,Persons,Negative or non-integer values,"Entered at booking, may be updated before arrival",Candidate Feature
+Meal,str,5,0,0.0,5954.1728515625,Type of meal booked,Category,Unexpected category or value,"Entered at booking, may be updated before arrival",Candidate Feature
+Country,str,177,488,0.40874445095904177,6051.9931640625,Country of origin,Category,Unexpected category or value,May only be confirmed at or near check-in,Candidate Feature
+MarketSegment,str,8,0,0.0,6764.62890625,Market segment designation,Category,Unexpected category or value,"Entered at booking, may be updated before arrival",Candidate Feature
+DistributionChannel,str,5,0,0.0,6335.9833984375,Booking distribution channel,Category,Unexpected category or value,"Entered at booking, may be updated before arrival",Candidate Feature
+IsRepeatedGuest,int64,2,0,0.0,932.734375,Whether the guest is a repeated guest,Binary (0/1),Values other than 0 or 1,"Entered at booking, may be updated before arrival",Candidate Feature
+PreviousCancellations,int64,15,0,0.0,932.734375,Number of previous canceled bookings,Count,Negative or non-integer values,"Entered at booking, may be updated before arrival",Candidate Feature
+PreviousBookingsNotCanceled,int64,73,0,0.0,932.734375,Number of previous non-canceled bookings,Count,Negative or non-integer values,"Entered at booking, may be updated before arrival",Candidate Feature
 ReservedRoomType,str,10,0,0.0,5829.58984375,Code of reserved room type,Category,Unexpected category or value,At initial booking,Candidate Feature
 AssignedRoomType,str,12,0,0.0,5829.58984375,Code of assigned room type,Category,Unexpected category or value,May become available later,Candidate Feature
 BookingChanges,int64,21,0,0.0,932.734375,Number of booking changes,Count,Negative or non-integer values,May become available later,Candidate Feature
-DepositType,str,3,0,0.0,6878.916015625,Type of booking deposit,Category,Unexpected category or value,Requires verification,Candidate Feature
-Agent,str,333,16340,13.686238378423655,5626.5478515625,Travel agency identifier,Identifier,Unexpected category or value,Requires verification,Identifier
-Company,str,352,112593,94.30689337465449,3861.3505859375,Company identifier,Identifier,Unexpected category or value,Requires verification,Identifier
+DepositType,str,3,0,0.0,6878.916015625,Type of booking deposit,Category,Unexpected category or value,"Entered at booking, may be updated before arrival",Candidate Feature
+Agent,str,333,16340,13.686238378423655,5626.5478515625,Travel agency identifier,Identifier,Unexpected category or value,"Entered at booking, may be updated before arrival",Identifier
+Company,str,352,112593,94.30689337465449,3861.3505859375,Company identifier,Identifier,Unexpected category or value,"Entered at booking, may be updated before arrival",Identifier
 DaysInWaitingList,int64,128,0,0.0,932.734375,Days spent on the waiting list,Days,Negative or non-integer values,May become available later,Candidate Feature
-CustomerType,str,4,0,0.0,6903.30078125,Type of customer booking,Category,Unexpected category or value,Requires verification,Candidate Feature
-ADR,float64,8879,0,0.0,932.734375,Average daily rate,Currency per night,Negative or unusually high values,Requires verification,Regression Target
-RequiredCarParkingSpaces,int64,5,0,0.0,932.734375,Number of required parking spaces,Count,Negative or non-integer values,Requires verification,Candidate Feature
-TotalOfSpecialRequests,int64,6,0,0.0,932.734375,Number of special requests,Count,Negative or non-integer values,Requires verification,Candidate Feature
+CustomerType,str,4,0,0.0,6903.30078125,Type of customer booking,Category,Unexpected category or value,"Entered at booking, may be updated before arrival",Candidate Feature
+ADR,float64,8879,0,0.0,932.734375,Average daily rate,Currency per night,Negative or unusually high values,Calculated from the stay's transactions,Regression Target
+RequiredCarParkingSpaces,int64,5,0,0.0,932.734375,Number of required parking spaces,Count,Negative or non-integer values,May only be confirmed at or near check-in,Candidate Feature
+TotalOfSpecialRequests,int64,6,0,0.0,932.734375,Number of special requests,Count,Negative or non-integer values,May only be confirmed at or near check-in,Candidate Feature
 ReservationStatus,str,3,0,0.0,6717.9580078125,Final reservation status,Category,Unexpected category or value,After booking outcome,Outcome-related Feature
 ReservationStatusDate,str,926,0,0.0,6878.916015625,Date of the last reservation status,Date,Unexpected category or value,After booking outcome,Outcome-related Feature
 Hotel,str,2,0,0.0,6957.158203125,Hotel source and type,Category,Unexpected category or value,At initial booking,Candidate Feature

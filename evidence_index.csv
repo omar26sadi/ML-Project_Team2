@@ -1,14 +1,16 @@
-Requirement,Evidence,Location
-1,"Data audit, duplicates and data dictionary",Section 1
-2,Data partition and saved record IDs,Section 2
-3,EDA figures F01-F08,Section 3
-4,Feature eligibility matrix,Section 4
-5,Missing values and outliers - F09-F10,Section 5
-6,Categorical encoding - F11-F12,Section 6
-7,Scaling comparison - F13-F14,Section 7
-8,Feature engineering - F15-F17,Section 8
-9,Unsupervised representation - F18-F19,Section 9
-10,Reusable preprocessing pipelines,Section 10
-11,Grid search and feature comparison - F20-F22,Section 11
-12,Numerical tracing and verification,Section 12
-13,Independent learning - RobustScaler,Section 13
+Requirement,Location
+1 Ingestion and audit,Cells 1-30
+2 Partition,Cells 31-40
+3 EDA F01-F08,Cells 41-63
+4 Eligibility and leakage,Cells 64-72
+"5 Missing values, outliers F09-F10",Cells 73-85
+6 Encoding F11-F12,Cells 86-97
+7 Scaling F13-F14,Cells 98-115
+8 Feature engineering F15-F17,Cells 116-131
+9 Unsupervised F18-F19,Cells 133-147
+10 Pipelines,Cells 148-162
+11 Grid search F20-F22,Cells 163-184
+12 Tracing and checks,Cells 185-196
+13 Independent learning,Cells 197-201
+14 Deliverables and findings summary,Cells 202-209
+15 AI declaration (README) and evidence index,Cells 203-206
